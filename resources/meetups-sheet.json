@@ -12,8 +12,24 @@
       "links": [
         "https://www.meetup.com/bilbao-programming-group/events/"
       ],
-      "next_meetup": null,
-      "past_meetups": [],
+      "next_meetup": "2027-01-25",
+      "past_meetups": [
+        {
+          "date": "2026-12-02",
+          "title": "Bilbao Programming Group: Clojure and Functional Programming meetup",
+          "photos": [],
+          "links": [
+            {
+              "title": "Recording",
+              "url": "https://www.youtube.com/watch?v=3bVmv0sozfE"
+            },
+            {
+              "title": null,
+              "url": "https://snyssfx.com/clojure_functional_lisp/index.html"
+            }
+          ]
+        }
+      ],
       "lat": 43.2634,
       "lng": -2.9348
     },
