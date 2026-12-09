@@ -312,8 +312,20 @@
       "links": [
         "https://clojure-cdmx.github.io/"
       ],
-      "next_meetup": null,
-      "past_meetups": [],
+      "next_meetup": "2027-01-14",
+      "past_meetups": [
+        {
+          "date": "2026-12-08",
+          "title": "Clojure CDMX #1",
+          "photos": [],
+          "links": [
+            {
+              "title": "Blog post",
+              "url": "https://clojure-cdmx.github.io"
+            }
+          ]
+        }
+      ],
       "lat": 19.4326,
       "lng": -99.1332
     },
