@@ -195,8 +195,19 @@
       "links": [
         "https://www.meetup.com/clojure-chiang-mai/events/"
       ],
-      "next_meetup": "2026-12-08",
+      "next_meetup": "2026-12-15",
       "past_meetups": [
+        {
+          "date": "2026-12-08",
+          "title": "Developer Hangout: Code & Coffee Chiang Mai",
+          "photos": [],
+          "links": [
+            {
+              "title": "Blog post",
+              "url": "https://luma.com/event/manage/evt-jV9xzl5Ek2J4xL2"
+            }
+          ]
+        },
         {
           "date": "2026-12-01",
           "title": "Developer Hangout: Code & Coffee Chiang Mai",
