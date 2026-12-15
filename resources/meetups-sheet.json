@@ -137,6 +137,12 @@
       "next_meetup": null,
       "past_meetups": [
         {
+          "date": "2026-12-01",
+          "title": "Clojure BR",
+          "photos": [],
+          "links": []
+        },
+        {
           "date": "2026-11-25",
           "title": "Clojure BR",
           "photos": [],
